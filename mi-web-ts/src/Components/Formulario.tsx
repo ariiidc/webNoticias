@@ -1,12 +1,16 @@
 import ListaNoticias from "./ListaNoticias";
-
-const Formulario = () => {
+import type { Noticia } from "./WebNoticias";
+const Formulario =  ({ noticia, consultarNoticias }: {
+  noticia: Noticia[];
+  consultarNoticias: (categoria: string) => Promise<void>;
+})  => {
   return (
     <div >
       <div className="flex justify-evenly">
         <div className="">
           <label htmlFor="Actualidad">Actualidad</label>
           <select
+            onChange={(evento) => consultarNoticias(evento.currentTarget.value)}
             id="Actualidad"
             name="Actualidad"
             className=" border-2 rounded p-2 m-2 border-gray-600 text-gray-600 bg-gray-300 "
@@ -23,6 +27,7 @@ const Formulario = () => {
         <div>
           <label htmlFor="Temas">Temas</label>
           <select
+            onChange={(evento) => consultarNoticias(evento.currentTarget.value)}
             id="Temas"
             name="Temas"
             className=" border-2 rounded p-2 m-2 border-gray-600 text-gray-600 bg-gray-300x bg-gray-300"
@@ -35,7 +40,7 @@ const Formulario = () => {
             <option value="food">Comida</option>
             <option value="health">Salud</option>
             <option value="science">Ciencia</option>
-            <option value="sport">Deportes</option>
+            <option value="sports">Deportes</option>
             <option value="technology">Tecnologia</option>
             <option value="tourism">Turismo</option>
             <option value="environment">Medio Ambiente</option>
@@ -45,7 +50,7 @@ const Formulario = () => {
         </div>
       </div>
 
-      <ListaNoticias></ListaNoticias>
+      <ListaNoticias noticia={noticia}></ListaNoticias>
     </div>
   );
 };

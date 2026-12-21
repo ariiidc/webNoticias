@@ -1,0 +1,22 @@
+:root {
+  /* Actualidad */
+  --categoria-breaking: #a34e1d;
+  --categoria-domestic: #1061ca;
+  --categoria-top: #ffd52f;
+  --categoria-politics: #8a0bdf;
+  --categoria-crime: #f70606;
+
+  /* Temas */
+  --categoria-business: #0b5001;
+  --categoria-education: #1061ca;
+  --categoria-entertainment: #ffd52f;
+  --categoria-food: #e022c1;
+  --categoria-health: #42f12a;
+  --categoria-science: #1061ca;
+  --categoria-sports: #f70606;
+  --categoria-technology: #8a0bdf;
+  --categoria-tourism: #a34e1d;
+  --categoria-environment: #0b5001;
+  --categoria-lifestyle: #ffd52f;
+  --categoria-other: #e022c1;
+}
